@@ -1,0 +1,8 @@
+{
+  "label": "Input & Output",
+  "position": 10,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn about user input, file handling, and data formatting in Python."
+  }
+}

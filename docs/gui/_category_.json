@@ -1,0 +1,8 @@
+{
+  "label": "GUI Development",
+  "position": 13,
+  "link": {
+    "type": "generated-index",
+    "description": "Build desktop applications with PyQt."
+  }
+}

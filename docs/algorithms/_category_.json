@@ -1,0 +1,8 @@
+{
+  "label": "Algorithms",
+  "position": 11,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn about common algorithms and their Python implementations."
+  }
+}

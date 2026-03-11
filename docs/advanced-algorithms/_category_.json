@@ -1,0 +1,8 @@
+{
+  "label": "Advanced Algorithms",
+  "position": 17,
+  "link": {
+    "type": "generated-index",
+    "description": "Complex algorithms: graphs, dynamic programming, trees, and more."
+  }
+}

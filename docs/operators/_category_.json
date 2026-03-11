@@ -1,0 +1,8 @@
+{
+  "label": "Operators",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn about Python operators: arithmetic, comparison, logical, bitwise, and more."
+  }
+}

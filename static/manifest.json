@@ -1,0 +1,24 @@
+{
+  "name": "Python Documentation",
+  "short_name": "Python Docs",
+  "description": "Comprehensive Python Reference & Cheatsheet - From basics to advanced algorithms, web frameworks, and data science.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "dir": "ltr",
+  "lang": "en",
+  "categories": ["education", "developer tools", "programming"],
+  "icons": [
+    {
+      "src": "/img/photo_9_2026-03-05_04-37-29.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
